@@ -1,0 +1,23 @@
+{
+    "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+    "apiVersion": 2,
+    "name": "acf/progress-bar",
+    "title": "Progress Bar",
+    "description": "A custom progress-bar block that uses ACF fields.",
+    "style": [
+        "file:./progress-bar.css"
+    ],
+    "category": "design",
+    "icon": "chart-bar",
+    "keywords": [
+        "progress-bar",
+        "percentage"
+    ],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "progress-bar.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

@@ -1,0 +1,7 @@
+.carousel-captions img {
+    display: flex;
+    max-width: 640px;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 3/2;
+}

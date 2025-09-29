@@ -1,0 +1,15 @@
+.slick-arrow {
+    color: white;
+    padding: 1em 2em;
+    border-radius: 2em;
+    background-color: darkorchid;
+    border: 0px solid white;
+}
+
+.slick-slider {
+    display: flex;
+}
+
+.slick-track img{
+    border-radius: 5%;
+}
